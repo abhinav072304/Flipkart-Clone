@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body{
+    background: whitesmoke;
+}
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+   
